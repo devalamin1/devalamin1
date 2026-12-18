@@ -59,8 +59,8 @@
   <path d="M15 13v2" />
   <path d="M9 13v2" /></g>
       <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">03</text>
-      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">SEO &amp; AEO</text>
-      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Schema and structured data,</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">AI-readiness audits and endpoints</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">that answer engines understand.</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">SEO, AEO &amp; GEO</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Technical SEO, structured data</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">and AI-readiness audits so sites</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">get cited by AI search and answers.</text>
     </g>
     <g transform="translate(28.0 248)" class="card c3">
       <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
@@ -83,8 +83,8 @@
       <g transform="translate(40 38)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
   <path d="m9 12 2 2 4-4" /></g>
       <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">05</text>
-      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">Security &amp; platform</text>
-      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Runtime upgrades, hardening,</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">hosting moves and vulnerability</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">scoring for sites that stay safe.</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">Cybersecurity</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Hardening, runtime upgrades,</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">vulnerability and protection</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">scoring for sites that stay safe.</text>
     </g>
     <g transform="translate(804.0 248)" class="card c5">
       <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
