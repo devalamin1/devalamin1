@@ -19,14 +19,32 @@ I care about the parts of a site people don't see but always feel: clean code, s
 
 ### What I work on
 
-| | |
-|---|---|
-| 🏗️ **Builds & rebuilds** | WordPress (Gutenberg, custom themes & plugins) and headless React / Next.js sites |
-| 🔌 **Integrations** | SSO, ATS and third-party APIs, GraphQL and REST, video and asset pipelines |
-| 🤖 **SEO & AEO** | Schema and structured data, AI-readiness audits, AI-friendly endpoints and context layers |
-| 📈 **Analytics automation** | Scripted client reporting with Search Console and Microsoft Clarity data |
-| 🛡️ **Security & platform** | Runtime upgrades, hardening, hosting moves, vulnerability scoring |
-| ⚙️ **DevOps** | CI/CD with GitHub Actions, deployments on Vercel, Netlify, AWS and Cloudflare |
+<table>
+  <tr>
+    <td width="220">🏗️ <b>Builds & rebuilds</b></td>
+    <td>WordPress (Gutenberg, custom themes &amp; plugins) and headless React / Next.js sites</td>
+  </tr>
+  <tr>
+    <td width="220">🔌 <b>Integrations</b></td>
+    <td>SSO, ATS and third-party APIs, GraphQL and REST, video and asset pipelines</td>
+  </tr>
+  <tr>
+    <td width="220">🤖 <b>SEO & AEO</b></td>
+    <td>Schema and structured data, AI-readiness audits, AI-friendly endpoints and context layers</td>
+  </tr>
+  <tr>
+    <td width="220">📈 <b>Analytics automation</b></td>
+    <td>Scripted client reporting with Search Console and Microsoft Clarity data</td>
+  </tr>
+  <tr>
+    <td width="220">🛡️ <b>Security & platform</b></td>
+    <td>Runtime upgrades, hardening, hosting moves, vulnerability scoring</td>
+  </tr>
+  <tr>
+    <td width="220">⚙️ <b>DevOps</b></td>
+    <td>CI/CD with GitHub Actions, deployments on Vercel, Netlify, AWS and Cloudflare</td>
+  </tr>
+</table>
 
 ### Right now
 
@@ -107,10 +125,6 @@ I care about the parts of a site people don't see but always feel: clean code, s
 
 ## 📊 GitHub activity
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.shion.dev/api?username=devalamin1&show_icons=true&count_private=true&hide_border=true&theme=tokyonight&bg_color=0b1220&title_color=38bdf8&icon_color=818cf8&text_color=cbd5e1" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.shion.dev/api/top-langs/?username=devalamin1&layout=compact&hide_border=true&theme=tokyonight&bg_color=0b1220&title_color=38bdf8&text_color=cbd5e1" alt="Top languages" />
-</p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=devalamin1&hide_border=true&background=0b1220&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=94a3b8&stroke=1e293b" alt="GitHub streak" />
 </p>
