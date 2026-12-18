@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="788" viewBox="0 0 1200 788" role="img" aria-label="Expertise: WordPress engineering, front end and headless, APIs and integrations, technical SEO and AEO, web performance, security, data and reporting, leadership and delivery">
+  <defs>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#6366f1" stop-opacity="0.28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#111a2e"/><stop offset="1" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="788" rx="20"/></clipPath>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .card { animation: fade .8s ease-out both; }
+      .c0 { animation-delay: 0.0s; } .c1 { animation-delay: 0.1s; } .c2 { animation-delay: 0.2s; } .c3 { animation-delay: 0.3s; } .c4 { animation-delay: 0.4s; } .c5 { animation-delay: 0.5s; } .c6 { animation-delay: 0.6s; } .c7 { animation-delay: 0.7s; }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="788" fill="url(#bg)"/>
+    <rect width="1200" height="788" fill="url(#grid)"/>
+    <rect width="1200" height="788" fill="url(#glow)"/>
+    <rect width="1200" height="3" fill="url(#accent)"/>
+    <g transform="translate(28.0 28)"><g class="card c0">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">WordPress engineering</text>
+      <rect x="28.0" y="80" width="121.5" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="88.7" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Custom themes</text><rect x="157.5" y="80" width="132.6" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="223.8" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Gutenberg blocks</text><rect x="298.1" y="80" width="146.6" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="371.4" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Plugin development</text><rect x="452.6" y="80" width="80.1" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="492.7" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">REST API</text><rect x="28.0" y="118" width="147.7" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="101.9" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Headless WordPress</text><rect x="183.7" y="118" width="140.7" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="254.0" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Hosting migrations</text>
+    </g></g>
+    <g transform="translate(610.0 28)"><g class="card c1">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#818cf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" />
+  <path d="M14 4v4" />
+  <path d="M18 4v4" />
+  <path d="M2 8h20" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">Front end &amp; headless</text>
+      <rect x="28.0" y="80" width="60.1" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="58.0" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">React</text><rect x="96.1" y="80" width="131.7" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="161.9" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Next.js SSR / SSG</text><rect x="235.8" y="80" width="88.8" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="280.2" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">TypeScript</text><rect x="332.6" y="80" width="101.7" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="383.4" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Tailwind CSS</text><rect x="28.0" y="118" width="150.0" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="103.0" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Component systems</text><rect x="186.0" y="118" width="110.8" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="241.4" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Responsive UI</text>
+    </g></g>
+    <g transform="translate(28.0 216)"><g class="card c2">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#818cf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5" />
+  <path d="M15 8V2" />
+  <path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" />
+  <path d="M9 8V2" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">APIs &amp; integrations</text>
+      <rect x="28.0" y="80" width="50.9" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="53.4" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">SSO</text><rect x="86.9" y="80" width="124.9" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="149.3" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">ATS integrations</text><rect x="219.8" y="80" width="127.5" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="283.5" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">REST &amp; GraphQL</text><rect x="355.3" y="80" width="122.4" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="416.5" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Third-party APIs</text><rect x="28.0" y="118" width="121.4" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="88.7" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Video platforms</text><rect x="157.4" y="118" width="136.1" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="225.4" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Secure downloads</text>
+    </g></g>
+    <g transform="translate(610.0 216)"><g class="card c3">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">Technical SEO &amp; AEO</text>
+      <rect x="28.0" y="80" width="160.2" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="108.1" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Schema.org / JSON-LD</text><rect x="196.2" y="80" width="161.9" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="277.2" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Structured data audits</text><rect x="366.1" y="80" width="148.3" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="440.3" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">AI-readiness scoring</text><rect x="28.0" y="118" width="151.8" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="103.9" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">AI-friendly endpoints</text><rect x="187.8" y="118" width="113.8" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="244.7" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Context layers</text>
+    </g></g>
+    <g transform="translate(28.0 404)"><g class="card c4">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 14 4-4" />
+  <path d="M3.34 19a10 10 0 1 1 17.32 0" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">Web performance</text>
+      <rect x="28.0" y="80" width="121.2" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="88.6" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Core Web Vitals</text><rect x="157.2" y="80" width="118.7" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="216.5" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Caching &amp; CDN</text><rect x="283.9" y="80" width="138.0" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="352.9" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Asset optimisation</text><rect x="28.0" y="118" width="133.6" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="94.8" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Lighthouse audits</text><rect x="169.6" y="118" width="87.7" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="213.4" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Cloudflare</text>
+    </g></g>
+    <g transform="translate(610.0 404)"><g class="card c5">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#818cf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">Security &amp; platform</text>
+      <rect x="28.0" y="80" width="137.1" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="96.6" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Runtime upgrades</text><rect x="173.1" y="80" width="114.3" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="230.3" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Site hardening</text><rect x="295.4" y="80" width="149.4" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="370.1" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Vulnerability scoring</text><rect x="28.0" y="118" width="134.8" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="95.4" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Access handovers</text><rect x="170.8" y="118" width="116.1" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="228.9" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Hosting moves</text>
+    </g></g>
+    <g transform="translate(28.0 592)"><g class="card c6">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#818cf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">Data &amp; reporting</text>
+      <rect x="28.0" y="80" width="119.3" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="87.7" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Search Console</text><rect x="155.3" y="80" width="124.3" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="217.5" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Microsoft Clarity</text><rect x="287.6" y="80" width="140.1" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="357.7" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Automated reports</text><rect x="28.0" y="118" width="108.1" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="82.0" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Data backfills</text><rect x="144.1" y="118" width="114.3" height="28" rx="14" fill="#818cf8" fill-opacity="0.07" stroke="#818cf8" stroke-opacity="0.28"/><text x="201.2" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Data archiving</text>
+    </g></g>
+    <g transform="translate(610.0 592)"><g class="card c7">
+      <rect width="562.0" height="168" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="22" width="40" height="40" rx="10" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(36 30)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+  <path d="M16 3.128a4 4 0 0 1 0 7.744" />
+  <path d="M22 21v-2a4 4 0 0 0-3-3.87" />
+  <circle cx="9" cy="7" r="4" /></g>
+      <text x="84" y="49" class="f" font-size="19" font-weight="700" fill="#f8fafc">Leadership &amp; delivery</text>
+      <rect x="28.0" y="80" width="148.6" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="102.3" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Technical leadership</text><rect x="184.6" y="80" width="150.6" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="259.9" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Scoping &amp; estimates</text><rect x="343.2" y="80" width="118.3" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="402.4" y="99" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Sprint planning</text><rect x="28.0" y="118" width="158.3" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="107.1" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">Client communication</text><rect x="194.3" y="118" width="59.8" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="224.2" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">CI/CD</text><rect x="262.1" y="118" width="125.1" height="28" rx="14" fill="#38bdf8" fill-opacity="0.07" stroke="#38bdf8" stroke-opacity="0.28"/><text x="324.7" y="137" class="f" font-size="13" fill="#cbd5e1" text-anchor="middle">QA with Cypress</text>
+    </g></g>
+
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="787" rx="19.5" fill="none" stroke="#1e293b"/>
+</svg>
