@@ -53,12 +53,12 @@
       <circle cx="58" cy="18" r="5.5" fill="#22c55e" fill-opacity=".85"/>
       <text x="184" y="23" class="m" font-size="12" fill="#64748b" text-anchor="middle">alamin.ts</text>
       <g class="m" font-size="14" xml:space="preserve">
-        <text x="22" y="64"><tspan fill="#c084fc">const</tspan><tspan fill="#f8fafc"> alamin = {</tspan></text>
-        <text x="22" y="88"><tspan fill="#7dd3fc">  role</tspan><tspan fill="#f8fafc">: </tspan><tspan fill="#86efac">"Lead Developer"</tspan><tspan fill="#f8fafc">,</tspan></text>
-        <text x="22" y="112"><tspan fill="#7dd3fc">  base</tspan><tspan fill="#f8fafc">: </tspan><tspan fill="#86efac">"London, UK"</tspan><tspan fill="#f8fafc">,</tspan></text>
-        <text x="22" y="136"><tspan fill="#7dd3fc">  stack</tspan><tspan fill="#f8fafc">: [</tspan><tspan fill="#86efac">"WP"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"Next.js"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"TS"</tspan><tspan fill="#f8fafc">],</tspan></text>
-        <text x="22" y="160"><tspan fill="#7dd3fc">  loves</tspan><tspan fill="#f8fafc">: [</tspan><tspan fill="#86efac">"perf"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"AEO"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"DX"</tspan><tspan fill="#f8fafc">],</tspan></text>
-        <text x="22" y="184"><tspan fill="#f8fafc">};</tspan><tspan class="cursor" fill="#38bdf8"> ▍</tspan></text>
+        <text x="22" y="64" style="white-space:pre"><tspan fill="#c084fc">const</tspan><tspan fill="#f8fafc"> alamin = {</tspan></text>
+        <text x="22" y="88" style="white-space:pre"><tspan fill="#7dd3fc">  role</tspan><tspan fill="#f8fafc">: </tspan><tspan fill="#86efac">"Lead Developer"</tspan><tspan fill="#f8fafc">,</tspan></text>
+        <text x="22" y="112" style="white-space:pre"><tspan fill="#7dd3fc">  base</tspan><tspan fill="#f8fafc">: </tspan><tspan fill="#86efac">"London, UK"</tspan><tspan fill="#f8fafc">,</tspan></text>
+        <text x="22" y="136" style="white-space:pre"><tspan fill="#7dd3fc">  stack</tspan><tspan fill="#f8fafc">: [</tspan><tspan fill="#86efac">"WP"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"Next.js"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"TS"</tspan><tspan fill="#f8fafc">],</tspan></text>
+        <text x="22" y="160" style="white-space:pre"><tspan fill="#7dd3fc">  loves</tspan><tspan fill="#f8fafc">: [</tspan><tspan fill="#86efac">"perf"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"AEO"</tspan><tspan fill="#f8fafc">, </tspan><tspan fill="#86efac">"DX"</tspan><tspan fill="#f8fafc">],</tspan></text>
+        <text x="22" y="184" style="white-space:pre"><tspan fill="#f8fafc">};</tspan><tspan class="cursor" fill="#38bdf8"> ▍</tspan></text>
       </g>
     </g>
   </g>
