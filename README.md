@@ -11,15 +11,24 @@
 
 <br />
 
-<img src="./assets/section-01-about-me.svg" alt="01. About me" width="100%" />
+<img src="./assets/title-about.svg" alt="01. About me" width="100%" />
 
 I'm **Md Al Amin**, Lead Full Stack Developer at **[Websure](https://websure.digital)** in London. I lead the build and integration work on client websites, turning designs and requirements into fast, secure, well-structured sites, from custom **WordPress** to headless **Next.js + TypeScript**.
 
-I care about the parts of a site people don't see but always feel: clean code, solid APIs, Core Web Vitals, security, and structured data that makes a site easy to find for search engines *and* AI answer engines.
+My work sits where engineering meets visibility. Alongside builds and rebuilds, I look after the technical layer that makes a site findable, measurable and secure: structured data and **answer engine optimisation (AEO)** so sites read well to both people and AI agents, automated performance reporting, and the upgrades and hardening that keep platforms healthy.
+
+As a lead developer I also own the delivery side: scoping and effort estimates, sprint planning, integration requirements with partner teams, and clear calls on what is in scope now and what belongs in a later phase.
+
+**How I work**
+
+- 🎯 **Scope first.** Clear estimates and agreed scope before the first line of code.
+- 🧱 **Build for people and machines.** Semantic markup, accessibility and structured data from day one.
+- ⚡ **Measure everything.** Core Web Vitals, analytics and reporting that show what changed and why.
+- 🔐 **Secure by default.** Current runtimes, least-privilege access and regular vulnerability checks.
 
 <br />
 
-<img src="./assets/section-02-what-i-do.svg" alt="02. What I do" width="100%" />
+<img src="./assets/title-what-i-do.svg" alt="02. What I do" width="100%" />
 
 <p align="center">
   <img src="./assets/what-i-do.svg" alt="What I do: builds and rebuilds, integrations, SEO and AEO, analytics automation, security and platform, DevOps and delivery" width="100%" />
@@ -27,7 +36,15 @@ I care about the parts of a site people don't see but always feel: clean code, s
 
 <br />
 
-<img src="./assets/section-03-right-now.svg" alt="03. Right now" width="100%" />
+<img src="./assets/title-expertise.svg" alt="03. Expertise" width="100%" />
+
+<p align="center">
+  <img src="./assets/expertise.svg" alt="Expertise: WordPress engineering, front end and headless, APIs and integrations, technical SEO and AEO, web performance, security and platform, data and reporting, leadership and delivery" width="100%" />
+</p>
+
+<br />
+
+<img src="./assets/title-right-now.svg" alt="04. Right now" width="100%" />
 
 <p align="center">
   <img src="./assets/now.svg" alt="Right now: leading website rebuilds at Websure, exploring answer engine optimisation, automating performance reporting" width="100%" />
@@ -35,7 +52,7 @@ I care about the parts of a site people don't see but always feel: clean code, s
 
 <br />
 
-<img src="./assets/section-04-tech-stack.svg" alt="04. Tech stack" width="100%" />
+<img src="./assets/title-tech-stack.svg" alt="05. Tech stack" width="100%" />
 
 <p align="center">
   <img src="./assets/tech-stack.svg" alt="Tech stack: TypeScript, JavaScript, PHP, HTML, CSS, GraphQL, React, Next.js, Vue, Angular, Alpine, TanStack Query, Tailwind, Sass, Bootstrap, jQuery, Three.js, Chart.js, WordPress, Node.js, Express, Apollo, Grav, AWS, Azure, Google Cloud, Cloudflare, Vercel, Netlify, NGINX, Apache, GitHub Actions, Git, Cypress, Selenium" width="100%" />
@@ -43,7 +60,7 @@ I care about the parts of a site people don't see but always feel: clean code, s
 
 <br />
 
-<img src="./assets/section-05-activity.svg" alt="05. Activity" width="100%" />
+<img src="./assets/title-activity.svg" alt="06. Activity" width="100%" />
 
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=devalamin1&hide_border=false&border_radius=20&background=0b1220&border=1e293b&ring=38bdf8&fire=818cf8&currStreakLabel=38bdf8&sideLabels=cbd5e1&currStreakNum=f8fafc&sideNums=f8fafc&dates=64748b&stroke=1e293b" alt="GitHub contribution streak" width="100%" />
@@ -51,7 +68,7 @@ I care about the parts of a site people don't see but always feel: clean code, s
 
 <br />
 
-<img src="./assets/section-06-lets-connect.svg" alt="06. Let's connect" width="100%" />
+<img src="./assets/title-connect.svg" alt="07. Let's connect" width="100%" />
 
 <p align="center">
   <a href="mailto:alamin@websure.digital"><img src="./assets/footer.svg" alt="Thanks for stopping by. Email alamin@websure.digital" width="100%" /></a>
