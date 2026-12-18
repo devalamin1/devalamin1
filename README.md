@@ -15,9 +15,15 @@
 
 I'm **Md Al Amin**, Lead Full Stack Developer at **[Websure](https://websure.digital)** in London. I lead the build and integration work on client websites, turning designs and requirements into fast, secure, well-structured sites, from custom **WordPress** to headless **Next.js + TypeScript**.
 
-My work sits where engineering meets visibility. Alongside builds and rebuilds, I look after the technical layer that makes a site findable, measurable and secure: structured data and **answer engine optimisation (AEO)** so sites read well to both people and AI agents, automated performance reporting, and the upgrades and hardening that keep platforms healthy.
+What I bring to a project:
 
-As a lead developer I also own the delivery side: scoping and effort estimates, sprint planning, integration requirements with partner teams, and clear calls on what is in scope now and what belongs in a later phase.
+**🏗️ Engineering.** Custom WordPress themes, Gutenberg blocks and plugins, headless React / Next.js front ends, and the integrations that tie them together: SSO, ATS platforms, REST and GraphQL APIs, and video and asset pipelines.
+
+**🔎 SEO, AEO & GEO.** Search now goes well beyond ten blue links. I make sites easy to find, understand and cite across classic search engines, answer engines and generative AI tools such as Google AI Overviews, ChatGPT and Perplexity. That means solid technical SEO (crawlability, metadata, Core Web Vitals), Schema.org / JSON-LD structured data, AI-readiness audits and scoring, and AI-friendly endpoints and context layers that give AI agents clean, reliable content.
+
+**🛡️ Cybersecurity.** Security is part of every build, not an afterthought. I harden WordPress and headless platforms, keep runtimes and dependencies current, protect file downloads and access during handovers, and help shape a vulnerability and protection-scoring method that tests how well sites stand up to real-world threats, including agent-driven testing.
+
+**📈 Data & delivery.** I automate client performance reporting with Search Console and Microsoft Clarity data, and as a lead developer I own scoping and effort estimates, sprint planning, integration requirements with partner teams, and clear calls on what is in scope now and what belongs in a later phase.
 
 **How I work**
 
