@@ -1,0 +1,11 @@
+{
+  "type": "normal",
+  "fileName": "profile-midnight.svg",
+  "backgroundColor": "#0b1220",
+  "foregroundColor": "#cbd5e1",
+  "strongColor": "#38bdf8",
+  "weakColor": "#64748b",
+  "radarColor": "#818cf8",
+  "growingAnimation": true,
+  "contribColors": ["#16213a", "#0c4a6e", "#0284c7", "#38bdf8", "#a5b4fc"]
+}
