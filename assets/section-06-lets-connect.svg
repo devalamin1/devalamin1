@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="64" viewBox="0 0 1200 64" role="img" aria-label="06. Let’s connect">
+  <defs>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#38bdf8" stop-opacity="0.9"/><stop offset="0.5" stop-color="#818cf8" stop-opacity="0.5"/><stop offset="1" stop-color="#818cf8" stop-opacity="0"/></linearGradient>
+    <style>.f { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; } .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .dot { animation: run 5s ease-in-out infinite; }
+      @keyframes run { 0% { transform: translateX(0); opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { transform: translateX(844px); opacity: 0; } }
+      @media (prefers-reduced-motion: reduce) { .dot { animation: none; opacity: 0; } }</style>
+  </defs>
+  <rect x="0" y="12" width="54" height="40" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="27" y="38" class="m" font-size="16" font-weight="700" fill="#38bdf8" text-anchor="middle">06</text>
+  <text x="72" y="42" class="f" font-size="28" font-weight="700" fill="#8b9bb4">Let’s connect</text>
+  <rect x="308" y="31" width="892" height="2" fill="url(#l)"/>
+  <circle class="dot" cx="308" cy="32" r="3.5" fill="#38bdf8"/>
+</svg>

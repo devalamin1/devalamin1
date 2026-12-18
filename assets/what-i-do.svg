@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="476" viewBox="0 0 1200 476" role="img" aria-label="What I do: builds, integrations, SEO and AEO, analytics automation, security, DevOps">
+  <defs>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#6366f1" stop-opacity="0.28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#111a2e"/><stop offset="1" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="476" rx="20"/></clipPath>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .card > * { animation: fade .8s ease-out both; }
+      .c0 > * { animation-delay: 0.00s; } .c1 > * { animation-delay: 0.12s; } .c2 > * { animation-delay: 0.24s; } .c3 > * { animation-delay: 0.36s; } .c4 > * { animation-delay: 0.48s; } .c5 > * { animation-delay: 0.60s; }
+      @keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="476" fill="url(#bg)"/>
+    <rect width="1200" height="476" fill="url(#grid)"/>
+    <rect width="1200" height="476" fill="url(#glow)"/>
+    <rect width="1200" height="3" fill="url(#accent)"/>
+    <g transform="translate(28.0 28)" class="card c0">
+      <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="26" width="48" height="48" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(40 38)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83z" />
+  <path d="M2 12a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 12" />
+  <path d="M2 17a1 1 0 0 0 .58.91l8.6 3.91a2 2 0 0 0 1.65 0l8.58-3.9A1 1 0 0 0 22 17" /></g>
+      <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">01</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">Builds &amp; rebuilds</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Custom WordPress themes, Gutenberg</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">blocks and headless React / Next.js</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">front ends, from design to launch.</text>
+    </g>
+    <g transform="translate(416.0 28)" class="card c1">
+      <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#818cf8"/>
+      <rect x="28" y="26" width="48" height="48" rx="12" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.35"/>
+      <g transform="translate(40 38)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22v-5" />
+  <path d="M15 8V2" />
+  <path d="M17 8a1 1 0 0 1 1 1v4a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V9a1 1 0 0 1 1-1z" />
+  <path d="M9 8V2" /></g>
+      <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">02</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">Integrations</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">SSO, ATS and third-party APIs,</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">GraphQL and REST, video and</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">asset pipelines that just work.</text>
+    </g>
+    <g transform="translate(804.0 28)" class="card c2">
+      <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="26" width="48" height="48" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(40 38)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8" />
+  <rect width="16" height="12" x="4" y="8" rx="2" />
+  <path d="M2 14h2" />
+  <path d="M20 14h2" />
+  <path d="M15 13v2" />
+  <path d="M9 13v2" /></g>
+      <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">03</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">SEO &amp; AEO</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Schema and structured data,</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">AI-readiness audits and endpoints</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">that answer engines understand.</text>
+    </g>
+    <g transform="translate(28.0 248)" class="card c3">
+      <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="26" width="48" height="48" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(40 38)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 16v5" />
+  <path d="M16 14.639V21" />
+  <path d="M20 10.656V21" />
+  <path d="m22 3-8.646 8.646a.5.5 0 0 1-.708 0L9.354 8.354a.5.5 0 0 0-.707 0L2 15" />
+  <path d="M4 18.463V21" />
+  <path d="M8 14.656V21" /></g>
+      <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">04</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">Analytics automation</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Scripted client reporting with</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">Search Console and Clarity data,</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">archived and always up to date.</text>
+    </g>
+    <g transform="translate(416.0 248)" class="card c4">
+      <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#818cf8"/>
+      <rect x="28" y="26" width="48" height="48" rx="12" fill="#818cf8" fill-opacity="0.12" stroke="#818cf8" stroke-opacity="0.35"/>
+      <g transform="translate(40 38)" fill="none" stroke="#818cf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></g>
+      <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">05</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">Security &amp; platform</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">Runtime upgrades, hardening,</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">hosting moves and vulnerability</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">scoring for sites that stay safe.</text>
+    </g>
+    <g transform="translate(804.0 248)" class="card c5">
+      <rect width="368.0" height="200" rx="16" fill="#0f172a" fill-opacity="0.85" stroke="#1e293b"/>
+      <rect x="28" y="0" width="56" height="2" fill="#38bdf8"/>
+      <rect x="28" y="26" width="48" height="48" rx="12" fill="#38bdf8" fill-opacity="0.12" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <g transform="translate(40 38)" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 6a9 9 0 0 0-9 9V3" />
+  <circle cx="18" cy="6" r="3" />
+  <circle cx="6" cy="18" r="3" /></g>
+      <text x="340.0" y="44" class="m" font-size="13" fill="#64748b" text-anchor="end">06</text>
+      <text x="28" y="98" class="f" font-size="20" font-weight="700" fill="#f8fafc">DevOps &amp; delivery</text>
+      <text x="28" y="122" class="f" font-size="15" fill="#94a3b8">CI/CD with GitHub Actions and</text><text x="28" y="144" class="f" font-size="15" fill="#94a3b8">deploys on Vercel, Netlify, AWS</text><text x="28" y="166" class="f" font-size="15" fill="#94a3b8">and Cloudflare, tested with Cypress.</text>
+    </g>
+
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="475" rx="19.5" fill="none" stroke="#1e293b"/>
+</svg>

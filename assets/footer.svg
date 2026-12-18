@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Thanks for stopping by. Contact: alamin@websure.digital">
+  <defs>
+    <radialGradient id="glow" cx="0.85" cy="0.1" r="0.7"><stop offset="0" stop-color="#6366f1" stop-opacity="0.28"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/><stop offset="0.55" stop-color="#111a2e"/><stop offset="1" stop-color="#0d1b2a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/><stop offset="1" stop-color="#818cf8"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="200" rx="20"/></clipPath>
+    <style>
+      .f { font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, Helvetica, Arial, sans-serif; }
+      .m { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .wave { animation: drift 10s ease-in-out infinite alternate; }
+      .wave2 { animation: drift 14s ease-in-out infinite alternate-reverse; }
+      @keyframes drift { from { transform: translateX(0); } to { transform: translateX(-120px); } }
+      @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="200" fill="url(#bg)"/>
+    <rect width="1200" height="200" fill="url(#grid)"/>
+    
+    <rect width="1200" height="3" fill="url(#accent)"/>
+    <path class="wave2" d="M-200 150 q 65.0 -14 130.0 0 t 130.0 0 q 65.0 -14 130.0 0 t 130.0 0 q 65.0 -14 130.0 0 t 130.0 0 q 65.0 -14 130.0 0 t 130.0 0 q 65.0 -14 130.0 0 t 130.0 0 q 65.0 -14 130.0 0 t 130.0 0 q 65.0 -14 130.0 0 t 130.0 0 V 200 H -200 Z" fill="#818cf8" fill-opacity="0.10"/>
+    <path class="wave" d="M-200 162 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 q 50.0 -10 100.0 0 t 100.0 0 V 200 H -200 Z" fill="#38bdf8" fill-opacity="0.10"/>
+    <text x="600.0" y="72" class="f" font-size="28" font-weight="800" fill="#f8fafc" text-anchor="middle">Thanks for stopping by.</text>
+    <text x="600.0" y="106" class="f" font-size="16" fill="#94a3b8" text-anchor="middle">Got a build, an integration or an AEO question? Let’s talk.</text>
+    <text x="600.0" y="140" class="m" font-size="15" fill="#38bdf8" text-anchor="middle">alamin@websure.digital</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="199" rx="19.5" fill="none" stroke="#1e293b"/>
+</svg>
